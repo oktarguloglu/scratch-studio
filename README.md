@@ -62,6 +62,10 @@ That DOI identifies version 1.0.3. To cite Scratch Studio without pinning a
 version, use https://doi.org/10.5281/zenodo.23751319, which always resolves to
 the latest release.
 
+Scratch Studio is registered as **RRID:SCR_029227**. For journals that ask for
+Research Resource Identifiers, name it in your Methods as
+"Scratch Studio (RRID:SCR_029227)".
+
 ---
 
 ## Support
